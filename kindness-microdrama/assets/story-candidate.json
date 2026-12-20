@@ -1,0 +1,52 @@
+{
+  "title": "",
+  "story_pattern": "",
+  "narrative_structure": "",
+  "hook": "",
+  "premise": "",
+  "setting": "",
+  "initial_conflict": "",
+  "kindness_act": "",
+  "impact_bridge": "",
+  "transformation": "",
+  "time_gap": "",
+  "future_conflict": "",
+  "payoff": "",
+  "twist": "",
+  "motif": "",
+  "callback": "",
+  "characters": [
+    {
+      "name": "",
+      "roles": ["benefactor"],
+      "archetypes": [],
+      "age": "",
+      "occupation": "",
+      "relationship": "",
+      "personality": "",
+      "goal": "",
+      "background": "",
+      "life_path": "",
+      "distinctive_traits": ""
+    },
+    {
+      "name": "",
+      "roles": ["beneficiary"],
+      "archetypes": [],
+      "age": "",
+      "occupation": "",
+      "relationship": "",
+      "personality": "",
+      "goal": "",
+      "background": "",
+      "life_path": "",
+      "distinctive_traits": ""
+    }
+  ],
+  "synopsis": "",
+  "beat_sheet": "",
+  "screenplay": "",
+  "target_duration_seconds": 150,
+  "quality_review": "",
+  "novelty_review": ""
+}

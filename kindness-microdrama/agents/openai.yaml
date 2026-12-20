@@ -1,0 +1,14 @@
+interface:
+  display_name: Kindness Microdrama Indonesia
+  short_description: Produksi cerita kebaikan pendek berbahasa Indonesia
+  default_prompt: Gunakan $kindness-microdrama untuk merancang cerita kebaikan orisinal
+    dan memeriksa riwayat cerita yang sudah disetujui.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

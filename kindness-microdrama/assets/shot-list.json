@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "story_id": null,
+  "story_version": null,
+  "aspect_ratio": "9:16",
+  "planned_duration_seconds": 150,
+  "shots": [
+    {
+      "shot_id": "SC01-SH01",
+      "scene_id": "SC01",
+      "timeline": "",
+      "start_seconds": 0,
+      "duration_seconds": 0,
+      "function_id": "",
+      "shot_type": "",
+      "angle": "",
+      "camera_movement": "",
+      "location_id": "",
+      "character_ids": [],
+      "prop_ids": [],
+      "reference_files": [],
+      "start_action": "",
+      "end_action": "",
+      "dialogue": [],
+      "audio": "",
+      "continuity_in": "",
+      "continuity_out": "",
+      "transition": "",
+      "production_risk": "",
+      "asset_status": "planned"
+    }
+  ]
+}

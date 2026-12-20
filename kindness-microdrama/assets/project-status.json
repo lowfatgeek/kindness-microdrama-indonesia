@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "episode_slug": "",
+  "channel_workspace": "",
+  "mode": "story-only",
+  "current_step": 1,
+  "story_id": null,
+  "story_version": null,
+  "gates": {
+    "story_lock": {"status": "pending", "approval": null},
+    "visual_lock": {"status": "pending", "approval": null},
+    "assets": {"status": "pending", "approval": null},
+    "final_video": {"status": "pending", "approval": null}
+  },
+  "artifacts": [],
+  "next_action": "",
+  "blockers": []
+}
