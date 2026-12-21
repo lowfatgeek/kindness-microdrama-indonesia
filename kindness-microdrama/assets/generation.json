@@ -1,0 +1,69 @@
+{
+  "scene": "",
+  "generation": "",
+  "route": "direct|visual",
+  "reason": "",
+  "seconds": 0,
+  "model": "",
+  "mode": "",
+  "schema_verified": false,
+  "references": [
+    {
+      "id": "",
+      "purpose": "",
+      "path": "",
+      "slot": "",
+      "variant_or_state": "",
+      "angle": ""
+    }
+  ],
+  "board_prompt": null,
+  "board_path": null,
+  "shots": [
+    {
+      "id": "",
+      "start": 0,
+      "end": 0,
+      "action": "",
+      "speaker": "",
+      "line": "",
+      "continuity_in": "",
+      "continuity_out": "",
+      "environment_variant": "",
+      "props": [
+        {
+          "id": "",
+          "action": "",
+          "before": {
+            "state": "",
+            "owner": "",
+            "hand": "",
+            "screen_side": "",
+            "orientation": "",
+            "quantity": ""
+          },
+          "after": {
+            "state": "",
+            "owner": "",
+            "hand": "",
+            "screen_side": "",
+            "orientation": "",
+            "quantity": ""
+          }
+        }
+      ]
+    }
+  ],
+  "video_prompt": "",
+  "qc": "pending",
+  "prompt_checks": [
+    {
+      "field": "video_prompt",
+      "unit": "",
+      "measured": null,
+      "limit": null,
+      "source": "",
+      "status": "unverified"
+    }
+  ]
+}

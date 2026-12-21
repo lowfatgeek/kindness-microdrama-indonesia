@@ -3,11 +3,13 @@ name: kindness-microdrama
 description: Develop original Indonesian-language short-form cinematic kindness stories and production plans for YouTube Shorts, Facebook Reels, and Instagram Reels, including immediate and delayed reciprocity, pay-it-forward, story ideas, dialogue, screenplay, visual bible, storyboard, AI image/video prompts, editing, and publishing. Use when asked for cerita kebaikan, kebaikan kecil yang mengubah hidup, balas budi, microdrama Indonesia, kindness storytelling, or to continue a kindness video project. Maintain a persistent approved-story registry and prevent recycling of premises or character concepts.
 ---
 
-# Kindness Microdrama Indonesia — v0.2.0
+# Kindness Microdrama Indonesia — v0.4.0
 
 Create original, emotionally credible fiction about a small kindness that changes a life. Optimize for viewer understanding, curiosity, emotional payoff and feasible AI filmmaking, not formulaic melodrama or promised virality. Indonesian settings and speech are the default; visual-generation prompts are in English with Indonesian spoken lines verbatim.
 
-## Mandatory v0.2.0 checks
+## Mandatory v0.4.0 checks
+Apply [Hybrid Adaptive Workflow](references/hybrid.md) before storyboarding, prompting or generating images or video. Always plan timed shots, choose direct or visual guidance per generation, and fill assets/generation.json per clip.
+Before preparing visual references read [Location and prop continuity](references/continuity-locks.md). Maintain assets/continuity.json per project. Validate the final rendered prompt and every visible state before submission.
 Read [emotion and continuity](references/emotion-continuity.md) and fill assets/scene-plan.json after synopsis, before beat sheet and screenplay. Set cast IDs, emotional stakes, scene-level acting E1–E5, intense readable hook, critical prop references and transitions. Naturalize dialogue, audit emotional impact, reveal timing and cast completeness before Gate 1. Recheck continuity at storyboard and asset QC. Apply [quality rubric](references/quality-rubric.md). Planning outputs are provisional until relevant gates are approved.
 
 ## Start or resume

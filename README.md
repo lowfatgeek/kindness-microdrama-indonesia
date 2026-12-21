@@ -1,6 +1,6 @@
 # Kindness Microdrama Indonesia
 
-**Versi 0.2.0** · Agent Skill · Bahasa Indonesia
+**Versi 0.4.0** · Agent Skill · Bahasa Indonesia
 
 > A little kindness can change a life — satu kebaikan kecil bisa mengubah kehidupan seseorang.
 
@@ -20,7 +20,7 @@ Bukan generator cerita sekali pakai: skill menyediakan library pola cerita, kara
 - [Contoh prompt](#contoh-prompt)
 - [Standar kualitas](#standar-kualitas)
 - [Pengembangan dan pemecahan masalah](#pengembangan-dan-pemecahan-masalah)
-- [Status versi 0.2.0](#status-versi-020)
+- [Status versi 0.4.0](#status-versi-040)
 
 ## Kemampuan
 
@@ -148,6 +148,18 @@ Pilihan mode yang tersedia:
 | Retrospective | Analisis performa terukur dan hipotesis untuk produksi selanjutnya |
 
 ## Workflow produksi
+
+### Produksi visual v0.3.0 dan v0.4.0
+
+1. Setelah naskah disetujui dan dicatat, buat referensi karakter serta lokasi. Isi [continuity.json](kindness-microdrama/assets/continuity.json) di folder episode. Catat arah kamera, cahaya, periode, ciri unik dan perubahan properti.
+2. Susun shot bertanda waktu. Pilih DIRECT untuk aksi sederhana atau VISUAL untuk perpindahan objek, pengungkapan dan komposisi penting. Lihat [panduan multishot](kindness-microdrama/references/hybrid.md).
+3. Simpan master sheet. Pilih panel yang sesuai untuk tiap shot dan cek tangan, posisi, jumlah serta pemilik objek sesuai [panduan kontinuitas](kindness-microdrama/references/continuity-locks.md).
+4. Salin [generation.json](kindness-microdrama/assets/generation.json) per klip. Petakan berkas ke slot model, tulis prompt Inggris dengan dialog Indonesia persis sesuai naskah, hitung ulang panjang setelah referensi terpasang. Tandai batas yang belum terverifikasi.
+5. Minta persetujuan visual sebelum render. Periksa frame awal dan akhir, perpindahan objek, emosi saat suara dimatikan, dan sinkronisasi bibir.
+
+Contoh perintah pengguna
+
+> Uji prompt Scene 01 tanpa render. Lampirkan referensi terurut, timeline, prompt final, jumlah karakter dan hasil pemeriksaan kontinuitas.
 
 ### Perubahan v0.2.0
 Setelah sinopsis, isi [scene plan](kindness-microdrama/assets/scene-plan.json) mengikuti [panduan emosi dan kontinuitas](kindness-microdrama/references/emotion-continuity.md). Daftarkan seluruh tokoh dan varian usia, tentukan ekspresi E1–E5, tujuan dan risiko per adegan. Sebelum Gate 1 periksa pembuka tanpa suara di tingkat rancangan, dialog bermakna ganda, kebocoran kejutan dan perpindahan properti. Kegagalan pemeriksaan wajib memicu revisi meski skor tinggi. Saat aset tersedia ulangi pemeriksaan pada hasil nyata.
@@ -425,7 +437,7 @@ Referensi: [dialogue.md](kindness-microdrama/references/dialogue.md), [quality-r
 
 Saat memperbaiki skill, modifikasi referensi yang relevan dan/atau `SKILL.md`, pertahankan portabilitas, validasi template serta script, dan uji pada workspace terpisah. Jangan memakai registry channel produksi sebagai tempat data tes.
 
-## Status versi 0.2.0
+## Status versi 0.4.0
 
 Registry versi sebelumnya telah melalui validasi struktur dan smoke test script registry menggunakan data sintetis (inisialisasi, penyimpanan, deteksi duplikasi, revisi, dan write lock). Belum diuji melalui produksi cerita/video nyata end-to-end pada seluruh agent yang disebutkan.
 

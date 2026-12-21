@@ -1,0 +1,53 @@
+{
+  "environments": [
+    {
+      "id": "",
+      "layout": "",
+      "anchors": "",
+      "axis": "",
+      "materials": "",
+      "variants": [
+        {
+          "id": "",
+          "period": "",
+          "weather": "",
+          "light": "",
+          "sheet_prompt": "",
+          "master_path": "",
+          "qc": ""
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "",
+      "dimensions": "",
+      "material": "",
+      "colour": "",
+      "invariant_marks": "",
+      "sheet_prompt": "",
+      "master_path": "",
+      "states": [
+        {
+          "id": "",
+          "parent": "",
+          "period": "",
+          "condition": "",
+          "quantity": "",
+          "orientation": ""
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "asset_id": "",
+      "variant_or_state": "",
+      "panel": "",
+      "angle": "",
+      "path": "",
+      "qc": ""
+    }
+  ]
+}
