@@ -1,12 +1,30 @@
 {
   "scene": "",
   "generation": "",
-  "route": "direct|visual",
+  "level": 2,
+  "route": "visual",
   "reason": "",
   "seconds": 0,
   "model": "",
   "mode": "",
   "schema_verified": false,
+  "board_references": [
+    {
+      "id": "",
+      "purpose": "",
+      "path": "",
+      "slot": "",
+      "variant_or_state": "",
+      "angle": ""
+    }
+  ],
+  "excluded_references": [
+    {
+      "id": "",
+      "reason": ""
+    }
+  ],
+  "board_qc": "pending",
   "references": [
     {
       "id": "",
@@ -51,7 +69,8 @@
             "quantity": ""
           }
         }
-      ]
+      ],
+      "panel": 1
     }
   ],
   "video_prompt": "",

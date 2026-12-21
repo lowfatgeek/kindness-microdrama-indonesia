@@ -88,4 +88,4 @@ Manual: present configuration/ideas and user selects. Semi-auto: choose defaults
 
 Collect actual platform, publication date, observation date, video duration, views, watch time/average view duration, completion or retention curve, likes/comments/shares/saves/subscriber changes, as available, plus sample size and definition. Missing fields stay null/unknown. Compare similar duration, platform and audience window. Track hook type, story pattern, time gap, character pairing and payoff; suggest one testable change per experiment rather than copying the top performer. Keep approved registry even for unpublished or unsuccessful stories; avoid deletion to artificially reset originality.
 
-Use [Hybrid Adaptive Workflow](hybrid.md) for steps 8–12. Record the route per generation in assets/generation.json.
+Use [Storyboard-First with Adaptive Reference Selection](hybrid.md) for steps 8–12. Record level, route, separate storyboard and video inputs, and exclusions per generation in assets/generation.json.
