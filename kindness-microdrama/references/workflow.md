@@ -23,6 +23,9 @@ Default planning workflow, scalable to agent capabilities. Work only requested s
 
 Suggested beat timing for 150s (adjust structure): hook 0–5s; setup + conflict 5–28s; kindness and immediate impact 28–57s; transition & credible progress 57–83s; new conflict/mystery 83–115s; recognition/reveal 115–133s; repayment/closure 133–150s. Not fixed: for immediate reciprocity, use more time to develop the encounter and motive rather than artificial time jumps. Plan first 1–3s to sustain viewer interest, end with earned resolution. Shorter formats sacrifice side beats, not causal logic.
 
+## Mandatory v0.2.0 checks
+Read [emotion and continuity](emotion-continuity.md) and fill assets/scene-plan.json after synopsis, before beat sheet and screenplay. Set cast IDs, emotional stakes, scene-level acting E1–E5, intense readable hook, critical prop references and transitions. Naturalize dialogue, audit emotional impact, reveal timing and cast completeness before Gate 1. Recheck continuity at storyboard and asset QC. Apply [quality rubric](quality-rubric.md). Planning outputs are provisional until relevant gates are approved.
+
 ## Layout
 
 Workspace is channel-specific (or an explicitly designated multi-channel parent with separate channel directories). Registry is canonical for that channel; do not place per-episode registries or embed history in installed skill. Example:

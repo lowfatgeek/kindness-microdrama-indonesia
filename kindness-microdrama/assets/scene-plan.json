@@ -1,0 +1,72 @@
+{
+  "stakes": "",
+  "need": "",
+  "hidden_emotion": "",
+  "cast": [
+    {
+      "id": "",
+      "variant_of": "",
+      "type": "",
+      "identity": "",
+      "appearance": "",
+      "wardrobe": "",
+      "voice": "",
+      "role": "",
+      "relationship": "",
+      "goal": "",
+      "scenes": "",
+      "reference": ""
+    }
+  ],
+  "props": [
+    {
+      "id": "",
+      "priority": "",
+      "design": "",
+      "state_refs": ""
+    }
+  ],
+  "scenes": [
+    {
+      "id": "",
+      "seconds": "",
+      "cast": "",
+      "objective": "",
+      "obstacle": "",
+      "trigger": "",
+      "felt": "",
+      "visible": "",
+      "intensity": "",
+      "acting": "",
+      "audience_question": "",
+      "end_state": ""
+    }
+  ],
+  "transitions": [
+    {
+      "shot": "",
+      "prop": "",
+      "before": "",
+      "action": "",
+      "after": "",
+      "holder": "",
+      "side": ""
+    }
+  ],
+  "reveals": [
+    {
+      "beat": "",
+      "clue": "",
+      "first_read": "",
+      "actual_meaning": "",
+      "leak_check": ""
+    }
+  ],
+  "audit": [
+    {
+      "check": "",
+      "evidence": "",
+      "status": ""
+    }
+  ]
+}

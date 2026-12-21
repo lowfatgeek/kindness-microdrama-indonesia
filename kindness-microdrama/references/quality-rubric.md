@@ -4,18 +4,18 @@ Rate each criterion from 0 to 5 with concrete evidence, not generic praise. 0 ab
 
 | Criterion | Weight | Questions |
 |---|---:|---|
-| Hook strength | 12 | Clear visual/verbal question in first seconds? Hook matches story? |
-| Originality | 10 | Distinct premise, character concepts, conflict, mechanism & payoff from registry? |
+| Hook strength | 14 | Clear visual/verbal question in first seconds? Hook matches story? |
+| Originality | 8 | Distinct premise, character concepts, conflict, mechanism & payoff from registry? |
 | Causal logic | 13 | Motivations, kindness, transformation, recognition, time gap and outcome fit? |
-| Character development | 10 | Dignity, agency, differentiated character, credible change? |
+| Character development | 8 | Dignity, agency, differentiated character, credible change? |
 | Pacing & curiosity | 10 | Progressive answer, no filler, readable time jumps, breathing room? |
-| Emotional payoff | 15 | Earned, specific, resolves main question, not empty moralizing? |
+| Emotional payoff | 17 | Earned, specific, resolves main question, not empty moralizing? |
 | Dialogue authenticity | 10 | Indonesian conversation, natural particles, context, short but not stiff? |
 | Visual storytelling | 8 | Key facts conveyed through action/reaction/visual clues? |
 | Cultural authenticity | 7 | Plausible local language, setting, practices, social detail without stereotype? |
 | Production feasibility | 5 | Duration, cast, continuity, AI motion/lip-sync, clear coverage and achievable shots? |
 
-Pass threshold ≥85/100 AND hook, causal logic and emotional payoff each ≥3/5. Even a high score fails if hard checks fail:
+Pass threshold ≥85/100 AND hook, causal logic and emotional payoff each ≥4/5. Even a high score fails if hard checks fail:
 - No substantive duplication of approved concept/main character combination or external distinctive storyline; semantic and automated checks completed, with evidence.
 - No contradiction, unexplained plot turn, impossible timeline, illogical recognition, unsupported transformation, or kindness-to-payoff bridge missing where needed.
 - No degrading spectacle, stereotypes, false real-event claim or unlicensed asset assumption; plan AI-fiction disclosure.
@@ -27,3 +27,6 @@ Log each criterion rating, supporting evidence, weaknesses, total, hard-check st
 # Final production checklist
 
 Gate 1 complete and story version recorded? Gate 2 locked visual bible/storyboard/reference decisions? Gate 3 actual assets reviewed/approved? Actual rendered vertical video inspected? Identity, chronology, continuity and audio consistent? Captions readable and match final dialogue? No unapproved deviations or real-event claims? Publishing copy appropriate and original? Gate 4 explicit final approval? If blocked or not produced, label accurately. Score does not certify virality or grant authorization to publish.
+
+## Mandatory vetoes v0.2.0
+Require evidence of a readable opening, concrete stakes, earned emotional change and payoff, complete cast/voice/variant coverage, fair reveal with no early leak and complete critical prop transitions. Missing evidence means revise even above 85. Distinguish predicted audience emotion from observed feedback. Show script checks separately from actual mute playback, performance timing and media checks still pending. Never mark approval from a score.

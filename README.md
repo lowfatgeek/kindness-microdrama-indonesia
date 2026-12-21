@@ -1,6 +1,6 @@
 # Kindness Microdrama Indonesia
 
-**Versi 0.1.0** · Agent Skill · Bahasa Indonesia
+**Versi 0.2.0** · Agent Skill · Bahasa Indonesia
 
 > A little kindness can change a life — satu kebaikan kecil bisa mengubah kehidupan seseorang.
 
@@ -20,7 +20,7 @@ Bukan generator cerita sekali pakai: skill menyediakan library pola cerita, kara
 - [Contoh prompt](#contoh-prompt)
 - [Standar kualitas](#standar-kualitas)
 - [Pengembangan dan pemecahan masalah](#pengembangan-dan-pemecahan-masalah)
-- [Status versi 0.1.0](#status-versi-010)
+- [Status versi 0.2.0](#status-versi-020)
 
 ## Kemampuan
 
@@ -148,6 +148,10 @@ Pilihan mode yang tersedia:
 | Retrospective | Analisis performa terukur dan hipotesis untuk produksi selanjutnya |
 
 ## Workflow produksi
+
+### Perubahan v0.2.0
+Setelah sinopsis, isi [scene plan](kindness-microdrama/assets/scene-plan.json) mengikuti [panduan emosi dan kontinuitas](kindness-microdrama/references/emotion-continuity.md). Daftarkan seluruh tokoh dan varian usia, tentukan ekspresi E1–E5, tujuan dan risiko per adegan. Sebelum Gate 1 periksa pembuka tanpa suara di tingkat rancangan, dialog bermakna ganda, kebocoran kejutan dan perpindahan properti. Kegagalan pemeriksaan wajib memicu revisi meski skor tinggi. Saat aset tersedia ulangi pemeriksaan pada hasil nyata.
+
 
 ```mermaid
 flowchart TD
@@ -296,6 +300,7 @@ kindness-microdrama-indonesia/
     │   ├── story-matrix.md
     │   ├── characters-conflicts-kindness.md
     │   ├── story-enrichment.md
+    │   ├── emotion-continuity.md
     │   ├── dialogue.md
     │   ├── cinematography.md
     │   ├── quality-rubric.md
@@ -304,6 +309,7 @@ kindness-microdrama-indonesia/
     │   └── research-benchmarks.md
     ├── assets/
     │   ├── icon.svg
+    │   ├── scene-plan.json
     │   ├── story-candidate.json
     │   ├── project-status.json
     │   └── shot-list.json
@@ -391,7 +397,7 @@ kindness act dan payoff yang benar-benar berbeda.
 
 ## Standar kualitas
 
-Story Quality Rubric menilai hook (12%), originality (10%), causal logic (13%), character development (10%), pacing/curiosity (10%), emotional payoff (15%), dialogue authenticity (10%), visual storytelling (8%), cultural authenticity (7%), dan production feasibility (5%). Rating 0–5 per kriteria; nilai kelulusan rencana ≥85/100 dan hook, causal logic, payoff masing-masing minimal 3/5. Hard checks tetap wajib; skor tinggi bukan jaminan viral atau persetujuan pengguna.
+Story Quality Rubric menilai hook (14%), originality (8%), causal logic (13%), character development (8%), pacing/curiosity (10%), emotional payoff (17%), dialogue authenticity (10%), visual storytelling (8%), cultural authenticity (7%), dan production feasibility (5%). Rating 0–5 per kriteria; nilai kelulusan rencana ≥85/100 dan hook, causal logic, payoff masing-masing minimal 4/5. Hard checks tetap wajib; skor tinggi bukan jaminan viral atau persetujuan pengguna.
 
 Dialog bukan teks formal yang dipendekkan. Sebagai contoh gaya:
 - Kaku: “Yang paling murah yang mana, Pak?”
@@ -419,15 +425,15 @@ Referensi: [dialogue.md](kindness-microdrama/references/dialogue.md), [quality-r
 
 Saat memperbaiki skill, modifikasi referensi yang relevan dan/atau `SKILL.md`, pertahankan portabilitas, validasi template serta script, dan uji pada workspace terpisah. Jangan memakai registry channel produksi sebagai tempat data tes.
 
-## Status versi 0.1.0
+## Status versi 0.2.0
 
-Versi awal ini telah melalui validasi struktur dan smoke test script registry menggunakan data sintetis (inisialisasi, penyimpanan, deteksi duplikasi, revisi, dan write lock). Belum diuji melalui produksi cerita/video nyata end-to-end pada seluruh agent yang disebutkan.
+Registry versi sebelumnya telah melalui validasi struktur dan smoke test script registry menggunakan data sintetis (inisialisasi, penyimpanan, deteksi duplikasi, revisi, dan write lock). Belum diuji melalui produksi cerita/video nyata end-to-end pada seluruh agent yang disebutkan.
 
 Rencana iterasi berikutnya:
 
 1. **Creative Test:** uji variasi ide, alur, hook, payoff dan dialog.
 2. **Production Test:** uji visual bible, continuity, storyboard dan prompt model yang dipakai.
 3. **Originality Test:** jalankan sesi baru dengan registry terisi; verifikasi bahwa ide dan karakter tidak diulang.
-4. Revisi framework berdasarkan temuan konkret sebelum v0.2.
+4. Revisi framework berdasarkan temuan konkret untuk iterasi berikutnya.
 
 Instruksi, batasan model, dan workflow dapat dikembangkan sesuai hasil pengujian. Tidak ada jaminan performa viral.
