@@ -10,7 +10,7 @@ Rate each criterion from 0 to 5 with concrete evidence, not generic praise. 0 ab
 | Character development | 8 | Dignity, agency, differentiated character, credible change? |
 | Pacing & curiosity | 10 | Progressive answer, no filler, readable time jumps, breathing room? |
 | Emotional payoff | 17 | Earned, specific, resolves main question, not empty moralizing? |
-| Dialogue authenticity | 10 | Indonesian conversation, natural particles, context, short but not stiff? |
+| Dialogue authenticity | 10 | Natural responses, varied turn lengths, complete thoughts, pauses and timing derived from speech? |
 | Visual storytelling | 8 | Key facts conveyed through action/reaction/visual clues? |
 | Cultural authenticity | 7 | Plausible local language, setting, practices, social detail without stereotype? |
 | Production feasibility | 5 | Duration, cast, continuity, AI motion/lip-sync, clear coverage and achievable shots? |
@@ -19,6 +19,7 @@ Pass threshold ≥85/100 AND hook, causal logic and emotional payoff each ≥4/5
 - No substantive duplication of approved concept/main character combination or external distinctive storyline; semantic and automated checks completed, with evidence.
 - No contradiction, unexplained plot turn, impossible timeline, illogical recognition, unsupported transformation, or kindness-to-payoff bridge missing where needed.
 - No degrading spectacle, stereotypes, false real-event claim or unlicensed asset assumption; plan AI-fiction disclosure.
+- Check each spoken sentence, even mid-turn. No comma immediately before its last word. Verify prompts and subtitles against approved speech.
 - Natural plausible spoken dialogue fits real timing (silent format is fine when intentionally chosen).
 - Beat and shot duration estimates reconcile with target, visual production is feasible, and pacing gives payoff room.
 

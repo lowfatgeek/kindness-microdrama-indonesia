@@ -1,6 +1,13 @@
-# Indonesian dialogue — natural speech standard
+# Natural Conversational Dialogue
 
-The user's strongest preference: short does not mean stiff. Dialogue must sound like something ordinary Indonesians would actually say. Preserve intelligibility, relationship, age, emotion and region. Use relaxed conversational Indonesian rather than literal English translation or formal writing.
+Draft the exchange in Indonesian before assigning shot lengths. Give each person a reason to speak and respond to the previous turn. Ordinary turns often run 10–25 words, including 2–3 connected sentences when useful. This is a flexible range per turn, never a quota per sentence or shot. Allow spontaneous explanations, hesitation, self-correction and repetition when motivated. Keep a short reaction, interruption or silence if it carries the emotion. Do not pad lines or invent past events to meet a word count.
+
+## Sentence endings
+
+Never insert a comma directly before the last word of a dialogue sentence, regardless of the word. Check each sentence separately, including inside a turn, before closing quotes, ellipses or a line ending without punctuation. Keep meaningful earlier commas. Apply to spoken lines in scripts, audio, prompts and subtitles. Do not treat a subtitle line wrap as a sentence boundary. Do not alter locked older speech silently. Flag any conflict for revision.
+
+- “Bu, mulai besok Ibu jangan jualan di sini lagi ya.”
+- “Lho, memangnya saya salah apa ya Mas? Saya kan cuma jualan di sini, nggak ganggu siapa-siapa.”
 
 ## Required style calibration (before → preferred)
 
@@ -16,22 +23,16 @@ These examples teach rhythm and intent; do not reuse their plots/dialogue as a t
 DG-01 Hook; 02 Expose Conflict; 03 Show Vulnerability; 04 Reveal Character; 05 Create Curiosity; 06 Build Suspense; 07 Offer Kindness; 08 Refuse Kindness; 09 Hope; 10 Reveal Identity; 11 Callback; 12 Resolution. A line may serve several. Cut lines serving none.
 
 Rules:
-- One short conversational thought per turn where possible; not every exchange has a punchline.
+- Read adjacent turns together. Merge clipped fragments from the same speaker when the thought continues. Keep different speakers distinct.
 - Do not narrate what is visible, explain the moral, announce a life story to a stranger, introduce someone unnaturally, or cram transformation into a speech.
 - Show emotional weight through choice, gestures, eye contact, pauses, breathing and reaction shots; tears are optional, not constant.
 - Prefer believable gratitude over "Karena kebaikan Anda, hidup saya berubah total." Aim for specificity and relationship.
 - Keep core payoff intelligible with captions even if watched on mute; do not require voice-over to explain every action. Use narration only if important to clarity and requested/appropriate.
 
-## Timing
+## Dialogue-First, Timing-Second
 
-Conservative starting budget per shot, excluding needed pause, action and reaction time. At ~120–150 words/minute with pauses, use fewer words for emotionally heavy lines; verify actual generated audio.
-
-| Shot duration | Suggested spoken words |
-|---|---:|
-| 3 sec | 3–5 |
-| 5 sec | 6–10 |
-| 8 sec | 12–16 |
-| 10 sec | 16–20 |
-| 15 sec | 24–30 |
+1. Read the complete exchange at the intended emotional pace. If audio is unavailable, label the timing as estimated. Estimate speech seconds as word count × 60 / speaking rate (start around 120–150 words per minute). Add pauses, breaths and reactions that do not overlap speech. Example: 18 words at 120 wpm take 9 seconds plus 1 second of silence, or 10 seconds total.
+2. Allocate shots around the performance. A turn can span a cut or continue over a reaction. Never shorten speech simply to meet a default shot length. For a fixed runtime, redistribute unlocked beats or split clips at a natural boundary. Preserve locked totals. If still infeasible, propose a timing or wording revision before changing approved material.
+3. Before approval check sentence endings, variation and responsiveness. Recheck the assembled utterance after splitting clips. Verify actual audio timing once available.
 
 Avoid forcing multiple speakers into short clips. If the generator cannot reliably distinguish speakers, create separate coverage (shot/reverse shot), use off-screen response or separately record audio as appropriate; never invent additional dialogue. Maintain voice casting, accent, pace, emotion and lip sync. Record actual timing and adjust edit or shot length. Use exact locked Indonesian dialogue in English video prompts, identifying speaker and performance. Subtitles reflect the actual approved spoken audio, not an early draft; break at natural phrase boundaries and keep readable on mobile. Speech must sound natural when read aloud; evaluate it as a conversation, not a transcript.

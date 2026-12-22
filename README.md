@@ -1,6 +1,6 @@
 # Kindness Microdrama Indonesia
 
-**Versi 0.5.0** · Agent Skill · Bahasa Indonesia
+**Versi 0.6.0** · Agent Skill · Bahasa Indonesia
 
 > A little kindness can change a life — satu kebaikan kecil bisa mengubah kehidupan seseorang.
 
@@ -20,7 +20,7 @@ Bukan generator cerita sekali pakai: skill menyediakan library pola cerita, kara
 - [Contoh prompt](#contoh-prompt)
 - [Standar kualitas](#standar-kualitas)
 - [Pengembangan dan pemecahan masalah](#pengembangan-dan-pemecahan-masalah)
-- [Status versi 0.5.0](#status-versi-050)
+- [Status versi 0.6.0](#status-versi-060)
 
 ## Kemampuan
 
@@ -32,7 +32,7 @@ Bukan generator cerita sekali pakai: skill menyediakan library pola cerita, kara
 | Character & Conflict | 10 peran karakter, 16 arketipe, 22 konflik |
 | Kindness Act Library | 34 mekanisme kebaikan, material maupun nonmaterial |
 | Story Enrichment | 25 motif visual, 10 callback, 18 plot twist, reveal timing |
-| Dialogue | Bahasa Indonesia percakapan yang singkat tetapi natural; konteks sosial, subteks, timing dan speaker |
+| Dialogue | Bahasa Indonesia percakapan alami dengan panjang giliran bicara yang bervariasi; konteks sosial, subteks, timing dan speaker |
 | Cinematography | Visual bible, shot library, camera movement, continuity, storyboard, prompt gambar/video/audio dan editing |
 | Quality Control | 10 kriteria penilaian berbobot, pemeriksaan kritis, revisi dan persetujuan |
 | Story Registry | Riwayat permanen cerita lengkap yang disetujui sekaligus fingerprint premis/karakter |
@@ -149,7 +149,7 @@ Pilihan mode yang tersedia:
 
 ## Workflow produksi
 
-### Produksi visual v0.5.0 — Storyboard-First
+### Produksi visual v0.6.0 — Storyboard-First
 
 1. Setelah naskah disetujui dan dicatat, buat referensi karakter serta lokasi. Isi [continuity.json](kindness-microdrama/assets/continuity.json) di folder episode. Catat arah kamera, cahaya, periode, ciri unik dan perubahan properti.
 2. Susun shot bertanda waktu. Pilih level per klip sesuai [panduan multishot](kindness-microdrama/references/hybrid.md). Gunakan Level 2 secara default.
@@ -169,7 +169,7 @@ Untuk Level 2 dan 3, buat satu storyboard per generate dengan satu panel per sho
 
 Contoh perintah di Codex
 
-> Gunakan kindness-microdrama v0.5.0. Uji Scene 01 tanpa render. Pertahankan dua close-up 0–4 dan 4–10 detik. Buat rencana storyboard dua panel dan pisahkan daftar referensi storyboard dari video. Jelaskan level pilihan, tampilkan prompt multishot, hitung karakter dan periksa kontinuitas.
+> Gunakan kindness-microdrama v0.6.0. Uji Scene 01 tanpa render. Tulis percakapan dahulu, lalu perkirakan waktu dua close-up berdasarkan tempo dan jeda. Buat rencana storyboard dua panel dan pisahkan daftar referensi storyboard dari video. Jelaskan level pilihan, tampilkan prompt multishot, hitung karakter dan periksa kontinuitas.
 
 ### Perubahan v0.2.0
 Setelah sinopsis, isi [scene plan](kindness-microdrama/assets/scene-plan.json) mengikuti [panduan emosi dan kontinuitas](kindness-microdrama/references/emotion-continuity.md). Daftarkan seluruh tokoh dan varian usia, tentukan ekspresi E1–E5, tujuan dan risiko per adegan. Sebelum Gate 1 periksa pembuka tanpa suara di tingkat rancangan, dialog bermakna ganda, kebocoran kejutan dan perpindahan properti. Kegagalan pemeriksaan wajib memicu revisi meski skor tinggi. Saat aset tersedia ulangi pemeriksaan pada hasil nyata.
@@ -421,7 +421,16 @@ kindness act dan payoff yang benar-benar berbeda.
 
 Story Quality Rubric menilai hook (14%), originality (8%), causal logic (13%), character development (8%), pacing/curiosity (10%), emotional payoff (17%), dialogue authenticity (10%), visual storytelling (8%), cultural authenticity (7%), dan production feasibility (5%). Rating 0–5 per kriteria; nilai kelulusan rencana ≥85/100 dan hook, causal logic, payoff masing-masing minimal 4/5. Hard checks tetap wajib; skor tinggi bukan jaminan viral atau persetujuan pengguna.
 
-Dialog bukan teks formal yang dipendekkan. Sebagai contoh gaya:
+**Natural Conversational Dialogue** berlaku mulai v0.6.0. Tulis percakapan utuh sebelum menentukan durasi shot. Biasanya satu giliran bicara berisi 10–25 kata dan boleh mencakup 2–3 kalimat. Reaksi singkat tetap wajar. Tambahkan jeda atau pengulangan hanya jika mendukung emosi. Jangan letakkan koma tepat sebelum kata terakhir dalam setiap kalimat dialog.
+
+> Bu, mulai besok Ibu jangan jualan di sini lagi ya.
+
+> Lho, memangnya saya salah apa ya Mas? Saya kan cuma jualan di sini, nggak ganggu siapa-siapa.
+
+Gunakan tempo bicara, jeda dan reaksi untuk menentukan durasi. Jika satu giliran melebihi batas klip, bagi di jeda alami dan jaga dialog yang sudah disetujui. Lihat [panduan dialog](kindness-microdrama/references/dialogue.md).
+
+Contoh perbaikan lain
+
 - Kaku: “Yang paling murah yang mana, Pak?”
 - Natural: “Yang paling murah yang mana ya Pak?”
 - Kaku: “Nggak, Ibu udah makan.”
@@ -447,7 +456,7 @@ Referensi: [dialogue.md](kindness-microdrama/references/dialogue.md), [quality-r
 
 Saat memperbaiki skill, modifikasi referensi yang relevan dan/atau `SKILL.md`, pertahankan portabilitas, validasi template serta script, dan uji pada workspace terpisah. Jangan memakai registry channel produksi sebagai tempat data tes.
 
-## Status versi 0.5.0
+## Status versi 0.6.0
 
 Registry versi sebelumnya telah melalui validasi struktur dan smoke test script registry menggunakan data sintetis (inisialisasi, penyimpanan, deteksi duplikasi, revisi, dan write lock). Belum diuji melalui produksi cerita/video nyata end-to-end pada seluruh agent yang disebutkan.
 
