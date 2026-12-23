@@ -6,7 +6,7 @@ Choose a combination consciously. Record IDs and concrete execution. A matrix co
 
 | ID | Pattern | Mechanism | Initial planning mix |
 |---|---|---|---:|
-| SP-01 | Delayed Reciprocity | A small act opens a path; years later the former recipient recognizes or helps the giver. | 40% |
+| SP-01 | Delayed Reciprocity | Default to [five-act moral conflict](moral-conflict.md) with a contested decision and earned repayment. | 40% |
 | SP-02 | Immediate Reciprocity | Help is returned within hours/days, often from an unexpected source. | 10% |
 | SP-03 | Expectation Reversal | An encounter initially looks hostile/selfish; later facts reframe it and reveal gratitude. | 15% |
 | SP-04 | Kindness Chain / Pay It Forward | Recipient passes help to a third party; show meaningful ripple rather than an unrelated montage. | 5% |
@@ -72,7 +72,7 @@ Ensure an earned emotional reversal. A repayment need not be spectacular, expens
 - Primary story pattern; secondary pattern if useful; narrative structure and optional bookend.
 - Hook and central curiosity question; progressive reveals and closing answer.
 - Benefactor, beneficiary, their prior relationship, distinct supporting cast; archetype vs concrete identity.
-- Initial external/internal conflict, intensity; optional future conflict for delayed reciprocity.
+- Initial external/internal conflict, intensity; explicit future crisis before repayment for SP-01.
 - Specific kindness, personal cost, immediate impact, recipient agency and impact bridge; time gap and transformation.
 - Specific payoff, why the giver needs it, mechanism of rediscovery/reconnection, resolution.
 - Twist type / reveal timing if used; motif + callback, if meaningful.

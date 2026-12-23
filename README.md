@@ -1,6 +1,6 @@
 # Kindness Microdrama Indonesia
 
-**Versi 0.7.0** · Agent Skill · Bahasa Indonesia
+**Versi 0.8.0** · Agent Skill · Bahasa Indonesia
 
 > A little kindness can change a life — satu kebaikan kecil bisa mengubah kehidupan seseorang.
 
@@ -20,7 +20,7 @@ Bukan generator cerita sekali pakai: skill menyediakan library pola cerita, kara
 - [Contoh prompt](#contoh-prompt)
 - [Standar kualitas](#standar-kualitas)
 - [Pengembangan dan pemecahan masalah](#pengembangan-dan-pemecahan-masalah)
-- [Status versi 0.7.0](#status-versi-070)
+- [Status versi 0.8.0](#status-versi-080)
 
 ## Kemampuan
 
@@ -149,6 +149,22 @@ Pilihan mode yang tersedia:
 
 ## Workflow produksi
 
+### Balas budi dengan konflik moral — v0.8.0
+
+Untuk ide baru SP-01, gunakan [Delayed Reciprocity with Moral Conflict](kindness-microdrama/references/moral-conflict.md) sebagai pola utama. Sepuluh pola tetap tersedia. Panduan waktu fleksibel mengikuti kebutuhan dialog dan jeda.
+
+| Babak | Fokus | Contoh 150 detik |
+|---|---|---|
+| Kesulitan | A meminta sesuatu kepada B. Kekurangan dan dampaknya terungkap lewat percakapan. | 30 detik |
+| Konflik moral | C mendesak B menolak. A nyaris pergi saat menyadari risiko yang ditanggung B. | 33 detik |
+| Pertolongan | B tetap membantu, memenuhi kebutuhan mendesak dan membuka peluang. | 27 detik |
+| Pembalikan | Usaha A membuahkan hasil. Bertahun-tahun kemudian B menghadapi krisis. | 27 detik |
+| Balas budi | A menggunakan kemampuannya untuk mengatasi akar masalah B sambil menjaga martabatnya. | 33 detik |
+
+Tambahkan bagian `moral_conflict` dari [scene-plan.json](kindness-microdrama/assets/scene-plan.json) ke salinan kerja bila diperlukan. Pertahankan `conflict_checks` untuk kedua periode. Sebelum persetujuan, periksa bukti di adegan bahwa keberatan C memengaruhi pilihan B, bantuan memiliki konsekuensi dan keberhasilan A masuk akal.
+
+> Buat tiga ide Delayed Reciprocity. Variasikan permintaan A, alasan C menentang, risiko bagi B dan bentuk balas budi. Tunggu saya memilih sebelum menulis naskah.
+
 ### Kejelasan cerita v0.7.0
 
 **Show the Emotion, Tell the Problem** menggabungkan dialog yang menjelaskan masalah dengan akting yang memperlihatkan emosi.
@@ -184,7 +200,7 @@ Untuk Level 2 dan 3, buat satu storyboard per generate dengan satu panel per sho
 
 Contoh perintah di Codex
 
-> Gunakan kindness-microdrama v0.7.0. Uji Scene 01 tanpa render. Tulis percakapan dahulu, lalu perkirakan waktu dua close-up berdasarkan tempo dan jeda. Buat rencana storyboard dua panel dan pisahkan daftar referensi storyboard dari video. Jelaskan level pilihan, tampilkan prompt multishot, hitung karakter dan periksa kontinuitas.
+> Gunakan kindness-microdrama v0.8.0. Uji Scene 01 tanpa render. Tulis percakapan dahulu, lalu perkirakan waktu dua close-up berdasarkan tempo dan jeda. Buat rencana storyboard dua panel dan pisahkan daftar referensi storyboard dari video. Jelaskan level pilihan, tampilkan prompt multishot, hitung karakter dan periksa kontinuitas.
 
 ### Perubahan v0.2.0
 Setelah sinopsis, isi [scene plan](kindness-microdrama/assets/scene-plan.json) mengikuti [panduan emosi dan kontinuitas](kindness-microdrama/references/emotion-continuity.md). Daftarkan seluruh tokoh dan varian usia, tentukan ekspresi E1–E5, tujuan dan risiko per adegan. Sebelum Gate 1 periksa pembuka tanpa suara di tingkat rancangan, dialog bermakna ganda, kebocoran kejutan dan perpindahan properti. Kegagalan pemeriksaan wajib memicu revisi meski skor tinggi. Saat aset tersedia ulangi pemeriksaan pada hasil nyata.
@@ -471,7 +487,7 @@ Referensi: [dialogue.md](kindness-microdrama/references/dialogue.md), [quality-r
 
 Saat memperbaiki skill, modifikasi referensi yang relevan dan/atau `SKILL.md`, pertahankan portabilitas, validasi template serta script, dan uji pada workspace terpisah. Jangan memakai registry channel produksi sebagai tempat data tes.
 
-## Status versi 0.7.0
+## Status versi 0.8.0
 
 Registry versi sebelumnya telah melalui validasi struktur dan smoke test script registry menggunakan data sintetis (inisialisasi, penyimpanan, deteksi duplikasi, revisi, dan write lock). Belum diuji melalui produksi cerita/video nyata end-to-end pada seluruh agent yang disebutkan.
 

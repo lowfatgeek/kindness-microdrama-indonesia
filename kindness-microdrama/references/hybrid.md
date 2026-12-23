@@ -1,4 +1,4 @@
-# Storyboard-First with Adaptive Reference Selection v0.7.0
+# Storyboard-First with Adaptive Reference Selection v0.8.0
 
 Separate narrative scene, camera shot and generation (one model call). Time the spoken exchange first per [dialogue rules](dialogue.md). Treat clip targets as planning guidance. Rebalance unlocked shots or split at natural pauses while preserving locked totals. Always write timed textual storyboard and shot list. Default to multi-shot clips. Each shot belongs to one generation. Preserve confirmed scene totals. Group contiguous shots by location, timeline, references and emotional beat. Split at timeline changes, fragile handoffs, voice confusion, model limits or high retry cost. Single-shot inserts allowed. Use assets/generation.json once per generation.
 

@@ -86,5 +86,45 @@
       "order_verified": false,
       "review_status": "pending"
     }
-  ]
+  ],
+  "moral_conflict": {
+    "struggle": {
+      "requester_A": "",
+      "helper_B": "",
+      "request": "",
+      "requirement": "",
+      "gap": "",
+      "progressive_disclosures": [],
+      "refusal_impact": ""
+    },
+    "moral_choice": {
+      "opponent_C": "",
+      "motive": "",
+      "pressure": "",
+      "helper_hardship": "",
+      "cost_at_risk": "",
+      "withdrawal": "",
+      "decision_pause": ""
+    },
+    "kindness": {
+      "intervention": "",
+      "accepted_cost": "",
+      "immediate_relief": "",
+      "opportunity": ""
+    },
+    "reversal": {
+      "recipient_effort": "",
+      "milestone": "",
+      "elapsed_time": "",
+      "reunion_reason": "",
+      "helper_crisis": ""
+    },
+    "repayment": {
+      "earned_capability": "",
+      "root_cause_solution": "",
+      "helper_choice": "",
+      "callback": "",
+      "outcome": ""
+    }
+  }
 }

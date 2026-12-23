@@ -16,6 +16,8 @@ Rate each criterion from 0 to 5 with concrete evidence, not generic praise. 0 ab
 | Cultural authenticity | 7 | Plausible local language, setting, practices, social detail without stereotype? |
 | Production feasibility | 5 | Duration, cast, continuity, AI motion/lip-sync, clear coverage and achievable shots? |
 
+For SP-01 with moral conflict, apply the [five-act evidence checks](moral-conflict.md) before scoring. Include the cost, choice and causal bridge in the review.
+
 Pass threshold ≥85/100 AND hook, causal logic and emotional payoff each ≥4/5. Even a high score fails if hard checks fail:
 - No substantive duplication of approved concept/main character combination or external distinctive storyline; semantic and automated checks completed, with evidence.
 - No contradiction, unexplained plot turn, impossible timeline, illogical recognition, unsupported transformation, or kindness-to-payoff bridge missing where needed.
