@@ -2,6 +2,29 @@
 
 Draft the exchange in Indonesian before assigning shot lengths. Give each person a reason to speak and respond to the previous turn. Ordinary turns often run 10–25 words, including 2–3 connected sentences when useful. This is a flexible range per turn, never a quota per sentence or shot. Allow spontaneous explanations, hesitation, self-correction and repetition when motivated. Keep a short reaction, interruption or silence if it carries the emotion. Do not pad lines or invent past events to meet a word count.
 
+## Tell the story facts through conversation
+
+Default for new spoken pitches, scripts and requested rewrites. Respect silent or intentionally ambiguous briefs and locked dialogue. Apply to the lines offered in pitches and the whole causal chain in complete scripts.
+
+1. Give each speaker a reason to ask, object, clarify, accept or decline. Answer the last question before changing subjects. Replace vague pointers such as “yang itu” when a listener needs the picture to identify the subject.
+2. Say what changes. Make the permission or refusal clear, who bears the cost, what is due when and what the recipient agrees to whenever relevant. A handoff can mean a loan, sale or gift. Let someone clarify the terms.
+3. After a time jump establish changed circumstances and the reason for meeting through conversation. Connect the earlier help to a concrete opportunity. Confirm the practical result once earned. Distinguish a promise from completed help. Never invent facts to fill a gap.
+4. Choose particles by intent and relationship. “Loh” marks surprise, “kok” probes an unexpected fact, “kan” recalls shared knowledge, “sih” qualifies, “aja” softens a suggestion, “nih” offers something and “ya” can seek agreement. Vary by speaker. A direct answer may need none. Avoid mechanical repetition.
+5. Keep emotion playable. Avoid reciting shared facts or describing every gesture. Allow silence after the outcome is clear.
+
+### Calibration for meaning and delivery
+
+- “Katanya kamu sudah diterima di bengkel AC?” → “Loh katanya kamu sudah diterima kerja di bengkel AC?” Surprise motivates the question and “kerja” clarifies the offer.
+- “Pakai dulu aja.” → “Pakai gerobak saya dulu aja sampai gerobakmu selesai diperbaiki.”
+- “Terus gimana?” → “Kalau saya pakai gerobaknya seminggu, sewanya berapa ya Pak?” Answer directly. “Nggak usah bayar sewa. Saya cuma minta gerobaknya dikembalikan hari Minggu.”
+- “Akhirnya beres juga.” → “Uang jahitnya sudah masuk Bu. Sekarang saya bisa bayar kontrakan bulan ini.”
+
+Use these as language contrasts only. Create fresh situations, wording and voices.
+
+### Dialogue-only test
+
+Read spoken turns in order without action, props, captions, narration, headings or biographies. For each conflict identify the relationship, request, obstacle, stakes, decision, conditions, reason and concrete result. Repeat after a time jump, including how earlier help mattered. Exact elapsed years may stay on a title card. Preserve intentional secrets until their reveal. Rewrite the nearest motivated exchange for missing essential facts and repeat. Remove repetition and retime before shortening away meaning. Keep punctuation and timing rules below.
+
 ## Show the Emotion, Tell the Problem
 
 - Relationship Clarity. In the first shared exchange, let a decision, request or disagreement establish who each central character is to the other. Re-establish changed roles when needed after a time jump. Names, honorifics and profiles alone do not establish a relationship. Keep any secret identity concealed by stating the truthful role apparent now.
@@ -46,7 +69,7 @@ DG-01 Hook; 02 Expose Conflict; 03 Show Vulnerability; 04 Reveal Character; 05 C
 
 Rules:
 - Read adjacent turns together. Merge clipped fragments from the same speaker when the thought continues. Keep different speakers distinct.
-- Do not narrate what is visible, explain the moral, announce a life story to a stranger, introduce someone unnaturally, or cram transformation into a speech.
+- Avoid narrating incidental visible actions. Do not explain the moral, announce a life story to a stranger, introduce someone unnaturally, or cram transformation into a speech.
 - Show emotional weight through choice, gestures, eye contact, pauses, breathing and reaction shots; tears are optional, not constant.
 - Prefer believable gratitude over "Karena kebaikan Anda, hidup saya berubah total." Aim for specificity and relationship.
 - Keep core payoff intelligible with captions even if watched on mute; do not require voice-over to explain every action. Use narration only if important to clarity and requested/appropriate.

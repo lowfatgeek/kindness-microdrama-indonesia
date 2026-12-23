@@ -29,6 +29,10 @@ Pass threshold ≥85/100 AND hook, causal logic and emotional payoff each ≥4/5
 
 Log each criterion rating, supporting evidence, weaknesses, total, hard-check status, concrete revision actions. Run up to three meaningful review/revision cycles unless user asks otherwise; report any remaining failure instead of inflating ratings. Human approval is still mandatory.
 
+## Gate 1 dialogue check
+
+Apply the [dialogue-only test](dialogue.md) to the full conversation alongside the pre-intervention checks. For spoken stories repair essential decisions, terms or consequences available only from visuals. Cite decisive lines or scene IDs for decisions and outcomes. Check that particles fit intent and speaker. Report remaining ambiguity and distinguish text review from actual audio playback. Respect silent briefs and reveal timing.
+
 # Final production checklist
 Before pitching and before each approval, check age in each timeline. Only teenagers and adults may appear or participate, including incidental voices, extras and images within the scene.
 
