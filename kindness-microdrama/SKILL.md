@@ -3,11 +3,13 @@ name: kindness-microdrama
 description: Develop original Indonesian-language short-form cinematic kindness stories and production plans for YouTube Shorts, Facebook Reels, and Instagram Reels, including immediate and delayed reciprocity, pay-it-forward, story ideas, dialogue, screenplay, visual bible, storyboard, AI image/video prompts, editing, and publishing. Use when asked for cerita kebaikan, kebaikan kecil yang mengubah hidup, balas budi, microdrama Indonesia, kindness storytelling, or to continue a kindness video project. Maintain a persistent approved-story registry and prevent recycling of premises or character concepts.
 ---
 
-# Kindness Microdrama Indonesia — v0.6.0
+# Kindness Microdrama Indonesia — v0.7.0
 
 Create original, emotionally credible fiction about a small kindness that changes a life. Optimize for viewer understanding, curiosity, emotional payoff and feasible AI filmmaking, not formulaic melodrama or promised virality. Indonesian settings and speech are the default; visual-generation prompts are in English with Indonesian spoken lines verbatim.
 
-## Mandatory v0.6.0 checks
+## Mandatory v0.7.0 checks
+Show the Emotion, Tell the Problem. Apply Relationship Clarity and Explicit Problem Statement in [dialogue](references/dialogue.md). Establish key roles in the first shared exchange. Before each intervention, let the affected person explicitly voice the obstacle, concrete consequences and personal stakes. Repeat this check independently for the later hardship in delayed reciprocity. Show the emotional response through performance. Record evidence per conflict in assets/scene-plan.json and repair omissions before Gate 1.
+Cast only teenagers and adults in every new idea, script and production asset. No babies or younger children as participants, voices, background extras, flashbacks, photos or screen inserts. Indirect mention is fine if no child participation or depiction is required. Check every timeline before pitching and again before visual generation. Specify ages for all cast variants, use clearly teenage or older roles when uncertain, and redesign incompatible premises. This is a channel preference, not a guarantee of model acceptance.
 Apply [Natural Conversational Dialogue](references/dialogue.md) before writing dialogue. Draft complete exchanges before timing shots. Typical turns span 10–25 words and may contain 2–3 sentences. Vary length naturally. Never put a comma immediately before the final word of any spoken sentence. Check every sentence before story approval and preserve approved wording through prompts and subtitles.
 Apply [Storyboard-First with Adaptive Reference Selection](references/hybrid.md) before storyboarding, prompting or generating images or video. Always plan timed shots, default to Level 2 (visible cast + one storyboard per generation, one panel per shot), select Level 1 or 3 only with a reason, and fill assets/generation.json per clip.
 Before preparing visual references read [Location and prop continuity](references/continuity-locks.md). Maintain assets/continuity.json per project. Validate the final rendered prompt and every visible state before submission.
@@ -27,7 +29,7 @@ Read [emotion and continuity](references/emotion-continuity.md) and fill assets/
 - Compare every candidate against the full approved registry semantically and with the supplied deterministic preflight. Also compare ideas in the current batch. Explain flagged similarities and replace overly similar candidates. If no registry is accessible, do not claim novelty against history; ask for access or clearly limit work to unapproved drafts.
 - Present 3–5 concise options with a meaningful hook, kindness, consequence, payoff, pattern, and novelty notes. Get selection (unless user asks for autonomous draft selection). Idea selection is not completed-story approval.
 - Expand selected idea to synopsis, beat sheet with estimated timing, and complete screenplay. Show kindness through observable action and recipient agency. For delayed reciprocity, demonstrate the chain from kindness, to immediate change, to effort and credible long-term progress, to repayment under a new circumstance. Keep motivations plausible, stakes proportional and timeline coherent.
-- Write natural Indonesian dialogue following [dialogue rules](references/dialogue.md), not translated English or stiff moralizing. Dialogue may be absent where action and reactions communicate enough.
+- Write natural Indonesian dialogue following [dialogue rules](references/dialogue.md), not translated English or stiff moralizing. Silent beats are welcome once the essential relationship and hardship are clear.
 - Review using [story quality rubric](references/quality-rubric.md), revise weak points, and re-run the registry check on the final complete story. Score transparently; passing the rubric is never the same as user approval.
 
 ## Gate 1 — Story lock and registration (mandatory)

@@ -2,6 +2,28 @@
 
 Draft the exchange in Indonesian before assigning shot lengths. Give each person a reason to speak and respond to the previous turn. Ordinary turns often run 10–25 words, including 2–3 connected sentences when useful. This is a flexible range per turn, never a quota per sentence or shot. Allow spontaneous explanations, hesitation, self-correction and repetition when motivated. Keep a short reaction, interruption or silence if it carries the emotion. Do not pad lines or invent past events to meet a word count.
 
+## Show the Emotion, Tell the Problem
+
+- Relationship Clarity. In the first shared exchange, let a decision, request or disagreement establish who each central character is to the other. Re-establish changed roles when needed after a time jump. Names, honorifics and profiles alone do not establish a relationship. Keep any secret identity concealed by stating the truthful role apparent now.
+- Explicit Problem Statement. Early in each conflict, before the help arrives, let the person affected tell someone what has gone wrong, how it affects daily life and what they fear losing. Use a concrete incident, refusal or admission. Spread this across responsive turns as needed. Never rely solely on a sign, facial expression, narrator or private synopsis. If the user explicitly requires a silent format, use legible in-world writing or captions for the facts and record the adaptation.
+- Show emotion with a change in voice, face and action. Avoid speeches explaining the moral or announcing the future solution. Allow time for the listener to react. In delayed reciprocity the original helper needs a distinct problem statement before repayment. Preserve approved story facts and callbacks.
+- Plan one conflict_checks row per major problem after synopsis. Replace draft evidence with exact script excerpts and scene IDs before review. For an older draft add the missing rows to the working copy, leaving approved history intact.
+
+### Calibration example, not a reusable plot
+
+Opening, after a customer objects to the new barber:
+
+- Owner: “Ardi baru mulai kerja di tempat saya hari ini Pak. Saya udah lihat sendiri hasil cukurannya.”
+- Ardi folds his apron, unable to meet the owner's eyes. “Sebelum Bapak nerima saya, tiga tempat udah nolak begitu tahu saya pernah dipenjara.”
+- He stops at the door. “Saya takut kalau saya tetap kerja di sini, pelanggan Bapak yang lain juga ikut pergi.”
+
+Years later, before the job offer:
+
+- The owner sets down his scissors and steadies his wrist. “Sekarang tangan saya sering gemetar Di. Dua pelanggan terakhir terpaksa saya suruh pulang.”
+- “Uang sewa bulan depan aja belum kekumpul. Kalau alat-alat ini saya jual, paling nggak saya bisa lunasin tunggakan dulu.”
+
+An empty chair and shaking hands alone leave the financial consequences unclear. Keep the visual pause after the admission.
+
 ## Sentence endings
 
 Never insert a comma directly before the last word of a dialogue sentence, regardless of the word. Check each sentence separately, including inside a turn, before closing quotes, ellipses or a line ending without punctuation. Keep meaningful earlier commas. Apply to spoken lines in scripts, audio, prompts and subtitles. Do not treat a subtitle line wrap as a sentence boundary. Do not alter locked older speech silently. Flag any conflict for revision.
@@ -16,7 +38,7 @@ Never insert a comma directly before the last word of a dialogue sentence, regar
 - "Yang paling murah yang mana, Pak?" → "Yang paling murah yang mana ya Pak?"
 - "Nggak, Ibu udah makan." → "Nggak kok, Ibu udah makan."
 
-These examples teach rhythm and intent; do not reuse their plots/dialogue as a template. Include natural particles where they fit: ya, kok, aja, kan, lho, dong, deh, sih, nih, ternyata, bentar. Use natural hesitations, indirect requests, unfinished sentences, small corrections, replies that actually respond to the previous line, and action/subtext. Vary particles; avoid turning every line into the same verbal tic. Respect "Pak", "Bu", "Mas", "Mbak", "Nak", "Dek" and forms of address in context. A child, elderly vendor, nurse, friend and employer speak differently. Do not force a caricature accent; region-specific terms must be plausible and easy to understand. Keep vocabulary appropriate to social intimacy and time period.
+These examples teach rhythm and intent; do not reuse their plots/dialogue as a template. Include natural particles where they fit: ya, kok, aja, kan, lho, dong, deh, sih, nih, ternyata, bentar. Use natural hesitations, indirect requests, unfinished sentences, small corrections, replies that actually respond to the previous line, and action/subtext. Vary particles; avoid turning every line into the same verbal tic. Respect "Pak", "Bu", "Mas", "Mbak", "Nak", "Dek" and forms of address in context. A teenager, elderly vendor, nurse, friend and employer speak differently. Do not force a caricature accent; region-specific terms must be plausible and easy to understand. Keep vocabulary appropriate to social intimacy and time period.
 
 ## Dialogue functions (DG)
 

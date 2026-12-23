@@ -1,4 +1,5 @@
 # Story quality and production gates
+Before pitching and before each approval, check age in each timeline. Only teenagers and adults may appear or participate, including incidental voices, extras and images within the scene.
 
 Rate each criterion from 0 to 5 with concrete evidence, not generic praise. 0 absent/broken; 1 seriously deficient; 2 weak; 3 adequate; 4 strong; 5 exceptional. Score = sum(weight × rating / 5). Weights total 100.
 
@@ -20,12 +21,14 @@ Pass threshold ≥85/100 AND hook, causal logic and emotional payoff each ≥4/5
 - No contradiction, unexplained plot turn, impossible timeline, illogical recognition, unsupported transformation, or kindness-to-payoff bridge missing where needed.
 - No degrading spectacle, stereotypes, false real-event claim or unlicensed asset assumption; plan AI-fiction disclosure.
 - Check each spoken sentence, even mid-turn. No comma immediately before its last word. Verify prompts and subtitles against approved speech.
+- Hard check before Gate 1. Read only the dialogue up to each act of help. Cite the exact role cue, affected speaker's obstacle, practical consequence and personal stakes in conflict_checks. Check the first exchange and each later conflict independently. Check facial and physical cues without audio, then vocal delivery with audio. For an explicitly silent brief use the written evidence specified in dialogue.md. Revise and retime missing or late evidence, regardless of score. Include the scene IDs and findings in the review.
 - Natural plausible spoken dialogue fits real timing (silent format is fine when intentionally chosen).
 - Beat and shot duration estimates reconcile with target, visual production is feasible, and pacing gives payoff room.
 
 Log each criterion rating, supporting evidence, weaknesses, total, hard-check status, concrete revision actions. Run up to three meaningful review/revision cycles unless user asks otherwise; report any remaining failure instead of inflating ratings. Human approval is still mandatory.
 
 # Final production checklist
+Before pitching and before each approval, check age in each timeline. Only teenagers and adults may appear or participate, including incidental voices, extras and images within the scene.
 
 Gate 1 complete and story version recorded? Gate 2 locked visual bible/storyboard/reference decisions? Gate 3 actual assets reviewed/approved? Actual rendered vertical video inspected? Identity, chronology, continuity and audio consistent? Captions readable and match final dialogue? No unapproved deviations or real-event claims? Publishing copy appropriate and original? Gate 4 explicit final approval? If blocked or not produced, label accurately. Score does not certify virality or grant authorization to publish.
 

@@ -6,6 +6,7 @@
     {
       "id": "",
       "variant_of": "",
+      "age_years": null,
       "type": "",
       "identity": "",
       "appearance": "",
@@ -67,6 +68,23 @@
       "check": "",
       "evidence": "",
       "status": ""
+    }
+  ],
+  "conflict_checks": [
+    {
+      "conflict_id": "",
+      "timeline": "",
+      "first_exchange_scene": "",
+      "relationship_quote": "",
+      "affected_cast_id": "",
+      "problem_scene": "",
+      "obstacle_quote": "",
+      "consequence_quote": "",
+      "personal_stakes_quote": "",
+      "performance_cues": "",
+      "intervention_scene": "",
+      "order_verified": false,
+      "review_status": "pending"
     }
   ]
 }

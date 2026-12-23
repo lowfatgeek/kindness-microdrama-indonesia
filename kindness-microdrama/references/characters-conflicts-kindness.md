@@ -18,14 +18,14 @@ SR-01 Beneficiary (recipient); SR-02 Benefactor (giver); SR-03 Returning Benefic
 | CA-08 | Quiet Hero | Takes action without attention. |
 | CA-09 | Reluctant Receiver | Pride, embarrassment or prior experience makes accepting hard. |
 | CA-10 | Misjudged Stranger | Conduct has a plausible alternate interpretation. |
-| CA-11 | Compassionate Child | Age-appropriate empathy and limited resources; adults retain responsibility. |
+| CA-11 | Compassionate Teenager | Age-appropriate empathy and limited resources; adults retain responsibility. |
 | CA-12 | Redeemed Individual | Changes through decisions and accountability. |
 | CA-13 | Fallen Achiever | Once capable, now faces a believable setback. |
 | CA-14 | Unexpected Ally | Help comes from a believable but surprising person. |
 | CA-15 | Regretful Observer | Acts on a past missed opportunity. |
 | CA-16 | Legacy Keeper | Honors a past deed through others. |
 
-Social identities can come from children/teens, students, teachers, vendors, informal workers, transport, service workers, artisans, healthcare/public service, rural workers, professionals, entrepreneurs, family members, volunteers and neighbors. Rotate context; no occupation, class, gender, disability, religion, place or ethnicity is automatically virtuous/evil. Distinguish individuals through age, relationships, behavior, temperament, strengths, limits, goals, personal history, habits, speech and change over time. Names alone do not make a new character concept. Time-jump versions should retain age-compatible core identity.
+Social identities can come from teenagers, students, teachers, vendors, informal workers, transport, service workers, artisans, healthcare/public service, rural workers, professionals, entrepreneurs, family members, volunteers and neighbors. Rotate context; no occupation, class, gender, disability, religion, place or ethnicity is automatically virtuous/evil. Distinguish individuals through age, relationships, behavior, temperament, strengths, limits, goals, personal history, habits, speech and change over time. Names alone do not make a new character concept. Time-jump versions should retain age-compatible core identity.
 
 ## Conflict library (CF)
 

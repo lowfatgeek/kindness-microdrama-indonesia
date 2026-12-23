@@ -1,6 +1,6 @@
 # Kindness Microdrama Indonesia
 
-**Versi 0.6.0** · Agent Skill · Bahasa Indonesia
+**Versi 0.7.0** · Agent Skill · Bahasa Indonesia
 
 > A little kindness can change a life — satu kebaikan kecil bisa mengubah kehidupan seseorang.
 
@@ -20,7 +20,7 @@ Bukan generator cerita sekali pakai: skill menyediakan library pola cerita, kara
 - [Contoh prompt](#contoh-prompt)
 - [Standar kualitas](#standar-kualitas)
 - [Pengembangan dan pemecahan masalah](#pengembangan-dan-pemecahan-masalah)
-- [Status versi 0.6.0](#status-versi-060)
+- [Status versi 0.7.0](#status-versi-070)
 
 ## Kemampuan
 
@@ -149,7 +149,22 @@ Pilihan mode yang tersedia:
 
 ## Workflow produksi
 
-### Produksi visual v0.6.0 — Storyboard-First
+### Kejelasan cerita v0.7.0
+
+**Show the Emotion, Tell the Problem** menggabungkan dialog yang menjelaskan masalah dengan akting yang memperlihatkan emosi.
+
+1. Perjelas hubungan tokoh utama sejak percakapan pertama melalui keputusan atau tindakan yang wajar.
+2. Sebelum bantuan diberikan, biarkan tokoh yang kesulitan menceritakan hambatan, dampak konkret dan apa yang ia takutkan.
+3. Dalam cerita balas budi, lakukan pemeriksaan yang sama ketika penolong lama menghadapi masalah baru. Jaga kejutan tentang cara bantuan diberikan.
+4. Catat nomor adegan dan kutipan dialog dalam `conflict_checks` di [scene-plan.json](kindness-microdrama/assets/scene-plan.json). Perbaiki bagian yang masih samar sebelum meminta persetujuan naskah.
+
+Sejak v0.6.1, hanya remaja dan orang dewasa yang boleh tampil atau berpartisipasi, termasuk dalam kilas balik, foto, suara dan peran latar. Tentukan usia per periode. Ini preferensi produksi channel.
+
+Contoh perintah
+
+> Tulis drama balas budi dalam dua periode. Setelah naskah, tunjukkan dialog yang menjelaskan hubungan, masalah dan dampak di tiap periode sebelum pertolongan datang.
+
+### Produksi visual v0.7.0 — Storyboard-First
 
 1. Setelah naskah disetujui dan dicatat, buat referensi karakter serta lokasi. Isi [continuity.json](kindness-microdrama/assets/continuity.json) di folder episode. Catat arah kamera, cahaya, periode, ciri unik dan perubahan properti.
 2. Susun shot bertanda waktu. Pilih level per klip sesuai [panduan multishot](kindness-microdrama/references/hybrid.md). Gunakan Level 2 secara default.
@@ -169,7 +184,7 @@ Untuk Level 2 dan 3, buat satu storyboard per generate dengan satu panel per sho
 
 Contoh perintah di Codex
 
-> Gunakan kindness-microdrama v0.6.0. Uji Scene 01 tanpa render. Tulis percakapan dahulu, lalu perkirakan waktu dua close-up berdasarkan tempo dan jeda. Buat rencana storyboard dua panel dan pisahkan daftar referensi storyboard dari video. Jelaskan level pilihan, tampilkan prompt multishot, hitung karakter dan periksa kontinuitas.
+> Gunakan kindness-microdrama v0.7.0. Uji Scene 01 tanpa render. Tulis percakapan dahulu, lalu perkirakan waktu dua close-up berdasarkan tempo dan jeda. Buat rencana storyboard dua panel dan pisahkan daftar referensi storyboard dari video. Jelaskan level pilihan, tampilkan prompt multishot, hitung karakter dan periksa kontinuitas.
 
 ### Perubahan v0.2.0
 Setelah sinopsis, isi [scene plan](kindness-microdrama/assets/scene-plan.json) mengikuti [panduan emosi dan kontinuitas](kindness-microdrama/references/emotion-continuity.md). Daftarkan seluruh tokoh dan varian usia, tentukan ekspresi E1–E5, tujuan dan risiko per adegan. Sebelum Gate 1 periksa pembuka tanpa suara di tingkat rancangan, dialog bermakna ganda, kebocoran kejutan dan perpindahan properti. Kegagalan pemeriksaan wajib memicu revisi meski skor tinggi. Saat aset tersedia ulangi pemeriksaan pada hasil nyata.
@@ -456,7 +471,7 @@ Referensi: [dialogue.md](kindness-microdrama/references/dialogue.md), [quality-r
 
 Saat memperbaiki skill, modifikasi referensi yang relevan dan/atau `SKILL.md`, pertahankan portabilitas, validasi template serta script, dan uji pada workspace terpisah. Jangan memakai registry channel produksi sebagai tempat data tes.
 
-## Status versi 0.6.0
+## Status versi 0.7.0
 
 Registry versi sebelumnya telah melalui validasi struktur dan smoke test script registry menggunakan data sintetis (inisialisasi, penyimpanan, deteksi duplikasi, revisi, dan write lock). Belum diuji melalui produksi cerita/video nyata end-to-end pada seluruh agent yang disebutkan.
 
